@@ -1,0 +1,41 @@
+==================================
+       SYSTEM INFORMATION
+==================================
+
+DATE AND TIME:
+Sun Nov 29 05:42:05 AM EST 2026
+
+USERNAME:
+kali
+
+HOSTNAME:
+kali
+
+OPERATING SYSTEM:
+PRETTY_NAME="Kali GNU/Linux Rolling"
+
+KERNEL:
+7.2.15+kali-amd64
+
+CPU INFORMATION:
+Model name:                              AMD Ryzen 5 7535HS with Radeon Graphics
+
+MEMORY INFORMATION:
+               total        used        free      shared  buff/cache   available
+Mem:           1.9Gi       1.1Gi       232Mi        13Mi       784Mi       830Mi
+Swap:          953Mi       1.8Mi       951Mi
+
+DISK INFORMATION:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda1        79G   21G   54G  28% /
+
+NETWORK INFORMATION:
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+eth0             UP             192.168.68.129/24 fe80::ea4d:1133:499a:ad35/64 
+
+SYSTEM UPTIME:
+ 05:42:05 up  1:12,  1 user,  load average: 0.01, 0.07, 0.07
+
+==================================
+       SYSTEM CHECK COMPLETE
+==================================
